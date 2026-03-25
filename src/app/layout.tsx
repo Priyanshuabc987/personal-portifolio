@@ -3,8 +3,8 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Ascend Digital | Premium Tech Solutions',
-  description: 'Futuristic digital solutions for SaaS, E-commerce, and Local Businesses by IIT-trained engineers.',
+  title: 'Built by IIT Engineer | Custom Web & Automation Solutions',
+  description: 'I build high-performance websites, mobile apps, and AI automation systems for startups and growing businesses.',
 };
 
 export default function RootLayout({

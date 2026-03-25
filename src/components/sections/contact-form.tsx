@@ -7,7 +7,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Badge } from "@/components/ui/badge";
-import { Calendar, Mail, MessageSquare, Zap } from "lucide-react";
+import { Calendar, MessageSquare, Zap, Clock } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 export function ContactForm() {
@@ -21,7 +21,7 @@ export function ContactForm() {
       setLoading(false);
       toast({
         title: "Message Sent!",
-        description: "We'll get back to you within 24 hours.",
+        description: "I'll personally get back to you within a few hours.",
       });
     }, 1500);
   };
@@ -33,24 +33,23 @@ export function ContactForm() {
           <div className="space-y-8">
             <div className="space-y-4">
               <Badge variant="outline" className="text-secondary border-secondary/30 bg-secondary/5 font-bold px-4 py-1">
-                CONTACT US
+                LET'S BUILD
               </Badge>
-              <h2 className="text-4xl md:text-5xl font-bold">Secure Your <span className="text-gradient">Growth Slot</span></h2>
+              <h2 className="text-4xl md:text-5xl font-bold">Start Your <span className="text-gradient">Next Project</span></h2>
               <p className="text-muted-foreground text-lg leading-relaxed max-w-lg">
-                We only take on 5 high-ticket projects per month to ensure elite quality. Reach out today to see if we're a match for your vision.
+                I'm currently accepting 2-3 new projects. Whether it's a website or complex AI automation, I'll build it from scratch to your exact needs.
               </p>
             </div>
 
             <div className="space-y-6">
               <div className="flex items-center gap-4 p-4 rounded-2xl border bg-card/30 backdrop-blur-sm">
                 <div className="h-12 w-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary">
-                  <Calendar className="h-6 w-6" />
+                  <Clock className="h-6 w-6" />
                 </div>
                 <div>
-                  <div className="font-bold">Book a Strategy Call</div>
-                  <div className="text-sm text-muted-foreground">Free 15-min discovery audit</div>
+                  <div className="font-bold">Fast Response</div>
+                  <div className="text-sm text-muted-foreground">Expect a reply within 2-4 hours.</div>
                 </div>
-                <Button variant="outline" className="ml-auto rounded-full text-xs">Book Now</Button>
               </div>
 
               <div className="flex items-center gap-4 p-4 rounded-2xl border bg-card/30 backdrop-blur-sm">
@@ -58,11 +57,15 @@ export function ContactForm() {
                   <Zap className="h-6 w-6" />
                 </div>
                 <div>
-                  <div className="font-bold">Lead Magnet</div>
-                  <div className="text-sm text-muted-foreground">Download our 2024 Conversion Blueprint</div>
+                  <div className="font-bold">No Templates</div>
+                  <div className="text-sm text-muted-foreground">Every solution is custom-coded for you.</div>
                 </div>
-                <Button variant="outline" className="ml-auto rounded-full text-xs">Download</Button>
               </div>
+              
+              <Button size="lg" className="w-full rounded-full h-14 bg-background border text-foreground hover:bg-muted">
+                <Calendar className="mr-2 h-5 w-5" />
+                Schedule a 15-min Discovery Call
+              </Button>
             </div>
           </div>
 
@@ -70,33 +73,31 @@ export function ContactForm() {
             <div className="grid md:grid-cols-2 gap-6">
               <div className="space-y-2">
                 <Label htmlFor="name">Full Name</Label>
-                <Input id="name" placeholder="John Doe" required className="bg-background/50" />
+                <Input id="name" placeholder="Your name" required className="bg-background/50" />
               </div>
               <div className="space-y-2">
-                <Label htmlFor="email">Work Email</Label>
-                <Input id="email" type="email" placeholder="john@company.com" required className="bg-background/50" />
+                <Label htmlFor="email">Email</Label>
+                <Input id="email" type="email" placeholder="email@example.com" required className="bg-background/50" />
               </div>
             </div>
             <div className="space-y-2">
               <Label htmlFor="service">Interested In</Label>
               <select className="w-full h-10 px-3 py-2 rounded-md border border-input bg-background/50 text-sm focus:ring-2 focus:ring-primary outline-none appearance-none">
-                <option>SaaS Development</option>
-                <option>Elite E-commerce</option>
-                <option>Local Authority Dominance</option>
-                <option>Custom Enterprise Tech</option>
+                <option>Custom Website</option>
+                <option>Mobile App Development</option>
+                <option>WhatsApp Automation</option>
+                <option>AI / LLM Integration</option>
+                <option>Other Automation</option>
               </select>
             </div>
             <div className="space-y-2">
-              <Label htmlFor="message">Project Details</Label>
-              <Textarea id="message" placeholder="Tell us about your project goals and budget..." required className="min-h-[120px] bg-background/50" />
+              <Label htmlFor="message">Project Details & Budget</Label>
+              <Textarea id="message" placeholder="Briefly describe what you're looking to build..." required className="min-h-[120px] bg-background/50" />
             </div>
             <Button type="submit" className="w-full h-14 rounded-full text-lg font-bold group bg-primary hover:bg-primary/90" disabled={loading}>
-              {loading ? "Sending..." : "Submit Inquiry"}
+              {loading ? "Sending..." : "Send Message"}
               <MessageSquare className="ml-2 h-5 w-5 transition-transform group-hover:scale-110" />
             </Button>
-            <p className="text-center text-xs text-muted-foreground">
-              By submitting, you agree to our privacy policy and terms.
-            </p>
           </form>
         </div>
       </div>

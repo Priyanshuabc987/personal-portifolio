@@ -7,21 +7,21 @@ import { PlaceHolderImages } from "@/app/lib/placeholder-images";
 
 const reviews = [
   {
-    name: "Sarah Jenkins",
-    role: "CEO, NexaSystems",
-    content: "Ascend Digital transformed our vision into a powerhouse product. The attention to detail and engineering expertise is unmatched.",
+    name: "Rajesh Kumar",
+    role: "Founder, TechScale",
+    content: "He built our WhatsApp lead bot in just 3 days. It's saved us hours of manual work and doubled our lead response speed.",
     imageId: "client-1"
   },
   {
-    name: "Marcus Thorne",
-    role: "Founder, LuxeEcom",
-    content: "Our conversion rate tripled within two months of launch. They are not just developers; they are strategic growth partners.",
+    name: "Sarah Miller",
+    role: "Marketing Head, D2C Hub",
+    content: "The Next.js site he delivered is incredibly fast. Our conversion rates spiked immediately after launch. Highly recommended.",
     imageId: "client-2"
   },
   {
-    name: "Elena Rossi",
-    role: "Direct of Ops, GlobalReach",
-    content: "The futuristic UI they delivered set us apart from every competitor. Professional, timely, and truly world-class.",
+    name: "Arjun Singh",
+    role: "Real Estate Agent",
+    content: "Clean, professional, and understood our business logic perfectly. The automation systems he built are robust.",
     imageId: "client-3"
   }
 ];
@@ -32,11 +32,8 @@ export function Testimonials() {
       <div className="absolute top-0 right-0 w-96 h-96 bg-secondary/5 blur-[120px] rounded-full pointer-events-none" />
       <div className="container px-4 md:px-6 relative">
         <div className="text-center mb-16 space-y-4">
-          <h2 className="text-3xl md:text-5xl font-bold">Client Success Stories</h2>
-          <div className="flex items-center justify-center gap-1">
-            {[1, 2, 3, 4, 5].map(i => <Star key={i} className="h-5 w-5 fill-secondary text-secondary" />)}
-            <span className="ml-2 font-bold text-muted-foreground">5.0 average rating</span>
-          </div>
+          <h2 className="text-3xl md:text-5xl font-bold">What Clients Say</h2>
+          <p className="text-muted-foreground">Practical feedback from real business owners.</p>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8">
@@ -49,7 +46,7 @@ export function Testimonials() {
                 </div>
                 <p className="text-lg leading-relaxed italic mb-8">"{rev.content}"</p>
                 <div className="flex items-center gap-4">
-                  <div className="h-12 w-12 rounded-full overflow-hidden relative">
+                  <div className="h-12 w-12 rounded-full overflow-hidden relative border">
                     <Image 
                       src={img?.imageUrl || ''} 
                       alt={rev.name} 

@@ -9,10 +9,10 @@ export function Footer() {
           <div className="col-span-1 md:col-span-2 space-y-4">
             <div className="flex items-center gap-2 font-headline text-2xl font-bold text-gradient">
               <Rocket className="h-6 w-6 text-primary" />
-              Ascend Digital
+              Build with Prashant
             </div>
             <p className="text-muted-foreground max-w-sm">
-              Engineering high-ticket digital experiences that drive growth, trust, and authority. Built by IIT engineers for global visionaries.
+              I'm an IIT engineering student building high-performance digital tools for startups and founders worldwide.
             </p>
             <div className="flex gap-4">
               <Twitter className="h-5 w-5 text-muted-foreground hover:text-primary cursor-pointer transition-colors" />
@@ -21,29 +21,27 @@ export function Footer() {
             </div>
           </div>
           <div className="space-y-4">
-            <h4 className="font-bold">Services</h4>
+            <h4 className="font-bold text-sm uppercase tracking-widest text-primary/70">Navigation</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li className="hover:text-primary cursor-pointer">SaaS Development</li>
-              <li className="hover:text-primary cursor-pointer">Premium E-commerce</li>
-              <li className="hover:text-primary cursor-pointer">Tech Audits</li>
-              <li className="hover:text-primary cursor-pointer">AI Implementation</li>
+              <li className="hover:text-primary cursor-pointer">Services</li>
+              <li className="hover:text-primary cursor-pointer">My Work</li>
+              <li className="hover:text-primary cursor-pointer">Contact</li>
             </ul>
           </div>
           <div className="space-y-4">
-            <h4 className="font-bold">Company</h4>
+            <h4 className="font-bold text-sm uppercase tracking-widest text-primary/70">Expertise</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li className="hover:text-primary cursor-pointer">About Us</li>
-              <li className="hover:text-primary cursor-pointer">Case Studies</li>
-              <li className="hover:text-primary cursor-pointer">Contact</li>
-              <li className="hover:text-primary cursor-pointer">Careers</li>
+              <li className="hover:text-primary cursor-pointer">Next.js / React</li>
+              <li className="hover:text-primary cursor-pointer">Node.js / Python</li>
+              <li className="hover:text-primary cursor-pointer">AI / Automation</li>
             </ul>
           </div>
         </div>
         <div className="pt-8 border-t flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground">
-          <p>© 2024 Ascend Digital. All rights reserved.</p>
+          <p>© 2024 IIT Engineer Portfolio. Built with Next.js.</p>
           <div className="flex gap-6">
             <span className="hover:text-primary cursor-pointer">Privacy Policy</span>
-            <span className="hover:text-primary cursor-pointer">Terms of Service</span>
+            <span className="hover:text-primary cursor-pointer">Terms</span>
           </div>
         </div>
       </div>

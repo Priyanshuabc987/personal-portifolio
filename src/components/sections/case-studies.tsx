@@ -3,45 +3,44 @@
 
 import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent } from "@/components/ui/card";
 import { PlaceHolderImages } from "@/app/lib/placeholder-images";
-import { TrendingUp, PlayCircle } from "lucide-react";
+import { TrendingUp, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const projects = [
   {
     id: 'project-saas',
-    title: "Vortex Analytics",
-    category: "SaaS",
-    problem: "Outdated dashboard causing 45% churn rate in the first 30 days.",
-    solution: "Rebuilt with Next.js & real-time WebSockets for zero-latency data visualization.",
-    result: "Reduced churn by 60% and increased average session duration by 3x.",
-    metric: "60% Churn Reduction"
+    title: "Lead Capture System",
+    category: "Automation",
+    problem: "Real estate agent losing 40% of leads due to 4+ hour response times.",
+    solution: "Built a custom WhatsApp bot integrated with Google Sheets for instant automated lead qualification.",
+    result: "Response time dropped to 2 seconds. Lead conversion increased by 25%.",
+    metric: "Instant Lead Alerts"
   },
   {
     id: 'project-ecommerce',
-    title: "Lumiere Jewelry",
-    category: "E-commerce",
-    problem: "Mobile conversion rates stagnant at 0.8% due to slow performance.",
-    solution: "Implemented a headless Shopify architecture with image optimization & edge caching.",
-    result: "Mobile conversion spiked to 3.4%. Annual revenue increased by $1.2M.",
-    metric: "425% Conversion Lift"
+    title: "D2C Brand Storefront",
+    category: "Web Development",
+    problem: "Existing Shopify store was slow, hurting mobile conversion rates.",
+    solution: "Rebuilt as a headless Next.js storefront with optimized image delivery and edge caching.",
+    result: "Page speed improved by 70%. Mobile sales grew by 15% in the first month.",
+    metric: "70% Faster Loading"
   }
 ];
 
 export function CaseStudies() {
   return (
-    <section className="py-24 overflow-hidden">
+    <section id="work" className="py-24 overflow-hidden">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <div className="space-y-4">
-            <h2 className="text-3xl md:text-5xl font-bold">Case Studies</h2>
+            <h2 className="text-3xl md:text-5xl font-bold">Practical Results</h2>
             <p className="text-muted-foreground text-lg max-w-xl">
-              We focus on one thing: ROI. Here's how we've moved the needle for high-ticket clients.
+              I focus on delivering solutions that actually save time or make money.
             </p>
           </div>
           <Button variant="link" className="text-primary font-bold group">
-            See all projects <TrendingUp className="ml-2 h-4 w-4 group-hover:-translate-y-1" />
+            View all work <TrendingUp className="ml-2 h-4 w-4 group-hover:-translate-y-1" />
           </Button>
         </div>
 
@@ -72,7 +71,7 @@ export function CaseStudies() {
                       <p className="text-muted-foreground leading-relaxed">{project.solution}</p>
                     </div>
                     <div className="p-6 rounded-2xl bg-primary/5 border border-primary/10 space-y-2">
-                      <h4 className="font-bold text-foreground flex items-center">
+                      <h4 className="font-bold text-foreground">
                          The Result
                       </h4>
                       <p className="text-foreground font-medium text-lg leading-relaxed">{project.result}</p>
@@ -84,19 +83,18 @@ export function CaseStudies() {
                 </div>
 
                 <div className="flex-1 relative group cursor-pointer">
-                  <div className="aspect-[4/3] relative rounded-3xl overflow-hidden shadow-2xl">
+                  <div className="aspect-[4/3] relative rounded-3xl overflow-hidden shadow-2xl border bg-muted">
                     <Image 
                       src={img?.imageUrl || ''} 
                       alt={project.title} 
                       fill 
-                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                      className="object-cover transition-transform duration-700 group-hover:scale-105 opacity-80"
                       data-ai-hint={img?.imageHint}
                     />
                     <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
                       <div className="bg-background/90 p-4 rounded-full shadow-2xl backdrop-blur-sm">
-                        <PlayCircle className="h-12 w-12 text-primary fill-current" />
+                        <ExternalLink className="h-8 w-8 text-primary" />
                       </div>
-                      <span className="absolute bottom-8 text-white font-bold tracking-widest uppercase text-sm">See it in action</span>
                     </div>
                   </div>
                   <div className="absolute -z-10 -bottom-6 -right-6 w-full h-full border border-primary/20 rounded-3xl" />
