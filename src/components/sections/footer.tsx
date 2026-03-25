@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Rocket, Twitter, Linkedin, Github, Mail, Phone } from "lucide-react";
@@ -6,10 +5,10 @@ import Link from "next/link";
 
 export function Footer() {
   return (
-    <footer className="py-16 border-t bg-background overflow-hidden">
+    <footer className="py-16 border-t bg-background overflow-hidden w-full">
       <div className="container px-4 md:px-6">
-        <div className="grid md:grid-cols-4 gap-12 mb-12">
-          <div className="col-span-1 md:col-span-2 space-y-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+          <div className="sm:col-span-2 space-y-6">
             <div className="flex items-center gap-2 font-headline text-2xl font-bold text-gradient">
               <Rocket className="h-6 w-6 text-primary" />
               Preplinc Systems
@@ -39,10 +38,10 @@ export function Footer() {
           <div className="space-y-4">
             <h4 className="font-bold text-sm uppercase tracking-widest text-primary/70">Services</h4>
             <ul className="space-y-2 text-sm text-muted-foreground font-medium">
-              <li><Link href="/" className="hover:text-primary cursor-pointer">High-Performance Web</Link></li>
-              <li><Link href="/" className="hover:text-primary cursor-pointer">Mobile App Dev</Link></li>
-              <li><Link href="/" className="hover:text-primary cursor-pointer">WhatsApp Automation</Link></li>
-              <li><Link href="/" className="hover:text-primary cursor-pointer">AI Business Agents</Link></li>
+              <li><Link href="/#services" className="hover:text-primary">High-Performance Web</Link></li>
+              <li><Link href="/#services" className="hover:text-primary">Mobile App Dev</Link></li>
+              <li><Link href="/#services" className="hover:text-primary">WhatsApp Automation</Link></li>
+              <li><Link href="/#services" className="hover:text-primary">AI Business Agents</Link></li>
             </ul>
           </div>
 

@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -30,17 +29,19 @@ const projects = [
 
 export function CaseStudies() {
   return (
-    <section id="work" className="py-24 overflow-hidden">
+    <section id="work" className="py-24 overflow-hidden bg-background">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <div className="space-y-4">
             <h2 className="text-3xl md:text-5xl font-bold">Practical Results</h2>
             <p className="text-muted-foreground text-lg max-w-xl">
-              I focus on delivering solutions that actually save time or make money.
+              Delivering solutions that actually save time or make money. No generic templates.
             </p>
           </div>
-          <Button variant="link" className="text-primary font-bold group">
-            View all work <TrendingUp className="ml-2 h-4 w-4 group-hover:-translate-y-1" />
+          <Button variant="link" className="text-primary font-bold group p-0 h-auto" asChild>
+            <a href="#contact">
+              Discuss a project <TrendingUp className="ml-2 h-4 w-4 group-hover:-translate-y-1 transition-transform" />
+            </a>
           </Button>
         </div>
 
@@ -48,8 +49,8 @@ export function CaseStudies() {
           {projects.map((project, idx) => {
             const img = PlaceHolderImages.find(p => p.id === project.id);
             return (
-              <div key={idx} className={`flex flex-col gap-12 ${idx % 2 === 1 ? 'md:flex-row-reverse' : 'md:flex-row'}`}>
-                <div className="flex-1 space-y-8">
+              <div key={idx} className={`flex flex-col gap-12 ${idx % 2 === 1 ? 'md:flex-row-reverse' : 'md:flex-row'} items-center`}>
+                <div className="flex-1 space-y-8 w-full">
                   <div className="space-y-2">
                     <Badge variant="secondary" className="bg-secondary/10 text-secondary border-secondary/20 font-bold uppercase tracking-wider">
                       {project.category}
@@ -71,9 +72,7 @@ export function CaseStudies() {
                       <p className="text-muted-foreground leading-relaxed">{project.solution}</p>
                     </div>
                     <div className="p-6 rounded-2xl bg-primary/5 border border-primary/10 space-y-2">
-                      <h4 className="font-bold text-foreground">
-                         The Result
-                      </h4>
+                      <h4 className="font-bold text-foreground">The Result</h4>
                       <p className="text-foreground font-medium text-lg leading-relaxed">{project.result}</p>
                       <Badge className="mt-4 bg-primary text-primary-foreground px-4 py-1 text-sm font-bold rounded-full">
                         {project.metric}
@@ -82,13 +81,13 @@ export function CaseStudies() {
                   </div>
                 </div>
 
-                <div className="flex-1 relative group cursor-pointer">
+                <div className="flex-1 relative group w-full max-w-[600px]">
                   <div className="aspect-[4/3] relative rounded-3xl overflow-hidden shadow-2xl border bg-muted">
                     <Image 
                       src={img?.imageUrl || ''} 
                       alt={project.title} 
                       fill 
-                      className="object-cover transition-transform duration-700 group-hover:scale-105 opacity-80"
+                      className="object-cover transition-transform duration-700 group-hover:scale-105 opacity-90"
                       data-ai-hint={img?.imageHint}
                     />
                     <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
@@ -97,7 +96,8 @@ export function CaseStudies() {
                       </div>
                     </div>
                   </div>
-                  <div className="absolute -z-10 -bottom-6 -right-6 w-full h-full border border-primary/20 rounded-3xl" />
+                  {/* Decorative background element constrained to container */}
+                  <div className="absolute -z-10 -bottom-4 -right-4 md:-bottom-6 md:-right-6 w-1/2 h-1/2 border border-primary/20 rounded-3xl pointer-events-none" />
                 </div>
               </div>
             );
