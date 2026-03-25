@@ -9,49 +9,49 @@ const services = [
   {
     title: "High-Performance Websites",
     icon: <Laptop className="h-8 w-8 text-primary" />,
-    problem: "Slow, generic sites that fail to convert high-intent traffic.",
-    solution: "Custom-coded Next.js architectures built for sub-second speeds and SEO dominance.",
-    outcome: "Increased authority and 2x higher conversion rates.",
+    problem: "Slow, low-converting templates hurting your search rankings.",
+    solution: "Custom Next.js systems engineered for sub-second speeds and global SEO.",
+    outcome: "Increased organic traffic and 2x higher sales conversion.",
     price: "Starting at ₹10,000",
-    features: ["Next.js & Tailwind", "SEO Optimized", "CMS Integration", "Analytics"]
+    features: ["Next.js & Tailwind", "Global SEO Ready", "Dynamic CMS", "Performance Audit"]
   },
   {
     title: "WhatsApp Automation",
     icon: <MessageSquare className="h-8 w-8 text-primary" />,
-    problem: "Losing 40%+ leads due to slow manual response times.",
-    solution: "Custom WhatsApp API bots that qualify leads and answer FAQs 24/7.",
-    outcome: "Instant engagement and zero missed opportunities.",
+    problem: "Manual query handling causing slow response and lost leads.",
+    solution: "End-to-end API automation with custom menus and 24/7 AI query solving.",
+    outcome: "100% instant engagement with zero manual effort required.",
     price: "Starting at ₹5,000",
-    features: ["CRM Integration", "Auto-Qualification", "Broadcasts", "API Support"]
+    features: ["Automated Menus", "Zero-Touch CRM", "Query AI Solving", "Broadcast Engines"]
   },
   {
     title: "Mobile App Development",
     icon: <Smartphone className="h-8 w-8 text-secondary" />,
-    problem: "Complex business logic requiring a native mobile experience.",
-    solution: "Native-quality React Native or PWA solutions tailored to your workflows.",
-    outcome: "Seamless mobile operations and direct customer retention.",
+    problem: "Complex logic needing a native-quality global mobile experience.",
+    solution: "React Native or PWA solutions optimized for international markets.",
+    outcome: "Direct customer retention and seamless mobile performance.",
     price: "Custom Quote",
-    features: ["iOS & Android", "Push Notifications", "Offline Mode", "Cloud Sync"]
+    features: ["iOS & Android", "Push Notifications", "Cloud Integration", "Offline Mode"]
   },
   {
     title: "AI Business Agents",
     icon: <Bot className="h-8 w-8 text-secondary" />,
-    problem: "Repetitive manual tasks draining your team's energy.",
-    solution: "Custom LLM-powered agents that handle data, support, and scheduling.",
-    outcome: "Save 20+ hours per week per department.",
+    problem: "Repetitive manual tasks wasting your engineering team's time.",
+    solution: "Custom LLM agents that automate data analysis, support, and workflows.",
+    outcome: "Save 20+ hours per week on business operations.",
     price: "Custom Quote",
-    features: ["Custom GPTs", "Workflow Automation", "Data Extraction", "Voice AI"]
+    features: ["Bespoke LLMs", "Workflow Logic", "Auto-Extraction", "Voice Integration"]
   }
 ];
 
 export function Services() {
   return (
-    <section id="services" className="py-24 bg-muted/30">
+    <section id="services" className="py-24 bg-muted/30 overflow-hidden">
       <div className="container px-4 md:px-6">
         <div className="text-center space-y-4 mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold">Engineered Solutions</h2>
+          <h2 className="text-3xl md:text-5xl font-bold">Global Tech Solutions</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            We don't just build features; we build assets that generate revenue.
+            We build modern digital infrastructure for startups and businesses worldwide.
           </p>
         </div>
 

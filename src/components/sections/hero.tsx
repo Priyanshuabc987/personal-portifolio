@@ -11,26 +11,26 @@ export function Hero() {
   const partnerLogos = PlaceHolderImages.filter(img => img.id.startsWith('logo-'));
 
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/917307134641?text=Hi Priyanshu, I saw Preplinc and want to discuss a project.", "_blank");
+    window.open("https://wa.me/917307134641?text=Hi Priyanshu, I saw Preplinc Systems and want to discuss a project.", "_blank");
   };
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-grid-pattern">
+    <section className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-grid-pattern max-w-full">
       <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-background via-transparent to-background pointer-events-none z-10" />
       
       <div className="container relative z-20 px-4 md:px-6">
         <div className="flex flex-col items-center text-center space-y-8 max-w-4xl mx-auto">
           <Badge variant="outline" className="px-4 py-1.5 border-primary/50 bg-primary/10 text-primary-foreground">
             <Sparkles className="h-4 w-4 mr-2" />
-            Engineering Team led by IIT Graduates
+            Global Engineering Team led by IIT Graduate
           </Badge>
           
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1]">
-            We Architect <span className="text-gradient">Scalable Web Systems</span> & Intelligent Business Automation.
+            We Architect <span className="text-gradient">Scalable Web Systems</span> & Global AI Automation.
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">
-            Helping startups and businesses in Bangalore, Mumbai, and worldwide scale with custom-coded Next.js systems, mobile apps, and AI-driven workflows.
+            Helping founders in Bangalore, San Francisco, London, and worldwide scale with custom-coded Next.js systems, mobile apps, and WhatsApp AI automation.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
@@ -52,7 +52,7 @@ export function Hero() {
           </div>
 
           <div className="pt-12 flex flex-wrap justify-center gap-8 md:gap-16 opacity-40 grayscale hover:grayscale-0 transition-all overflow-hidden max-w-full">
-            <p className="w-full text-sm font-medium text-muted-foreground mb-4">Trusted by founders across high-tech hubs</p>
+            <p className="w-full text-sm font-medium text-muted-foreground mb-4">Trusted by startups across global tech hubs</p>
             {partnerLogos.map((logo) => (
               <div key={logo.id} className="h-6 w-20 relative flex-shrink-0">
                 <Image 
