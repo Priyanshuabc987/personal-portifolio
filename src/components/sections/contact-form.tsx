@@ -27,7 +27,7 @@ export function ContactForm() {
   };
 
   return (
-    <section id="contact" className="py-24 bg-muted/20">
+    <section id="contact" className="py-24 bg-muted/20 overflow-hidden">
       <div className="container px-4 md:px-6">
         <div className="grid lg:grid-cols-2 gap-16 items-start">
           <div className="space-y-8">

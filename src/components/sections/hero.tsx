@@ -68,7 +68,7 @@ export function Hero() {
         </div>
       </div>
       
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[150%] aspect-square bg-primary/5 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[1200px] aspect-square bg-primary/5 rounded-full blur-[120px] pointer-events-none" />
     </section>
   );
 }
