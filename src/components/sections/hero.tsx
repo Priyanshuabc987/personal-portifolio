@@ -11,7 +11,7 @@ export function Hero() {
   const partnerLogos = PlaceHolderImages.filter(img => img.id.startsWith('logo-'));
 
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/1234567890?text=Hi, I saw your portfolio and want to discuss a project.", "_blank");
+    window.open("https://wa.me/917307134641?text=Hi Priyanshu, I saw Preplinc and want to discuss a project.", "_blank");
   };
 
   return (
@@ -22,21 +22,23 @@ export function Hero() {
         <div className="flex flex-col items-center text-center space-y-8 max-w-4xl mx-auto">
           <Badge variant="outline" className="px-4 py-1.5 border-primary/50 bg-primary/10 text-primary-foreground">
             <Sparkles className="h-4 w-4 mr-2" />
-            Built by an IIT Engineering Student
+            Engineering Team led by IIT Graduates
           </Badge>
           
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1]">
-            I build websites, automation systems, and <span className="text-gradient">AI agents</span> that help businesses grow.
+            We Architect <span className="text-gradient">Scalable Web Systems</span> & Intelligent Business Automation.
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">
-            Helping startups, founders, and businesses scale using modern technology. No templates, just custom code designed to solve real business problems.
+            Helping startups and businesses in Bangalore, Mumbai, and worldwide scale with custom-coded Next.js systems, mobile apps, and AI-driven workflows.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-            <Button size="lg" className="w-full sm:w-auto px-8 h-14 text-base bg-primary hover:bg-primary/90 rounded-full group shadow-xl shadow-primary/20">
-              Book a Free Strategy Call
-              <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+            <Button size="lg" className="w-full sm:w-auto px-8 h-14 text-base bg-primary hover:bg-primary/90 rounded-full group shadow-xl shadow-primary/20" asChild>
+              <a href="#contact">
+                Book a Free Strategy Call
+                <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+              </a>
             </Button>
             <Button 
               variant="outline" 
@@ -49,10 +51,10 @@ export function Hero() {
             </Button>
           </div>
 
-          <div className="pt-12 flex flex-wrap justify-center gap-8 md:gap-16 opacity-40 grayscale hover:grayscale-0 transition-all">
-            <p className="w-full text-sm font-medium text-muted-foreground mb-4">Trusted by builders at</p>
+          <div className="pt-12 flex flex-wrap justify-center gap-8 md:gap-16 opacity-40 grayscale hover:grayscale-0 transition-all overflow-hidden max-w-full">
+            <p className="w-full text-sm font-medium text-muted-foreground mb-4">Trusted by founders across high-tech hubs</p>
             {partnerLogos.map((logo) => (
-              <div key={logo.id} className="h-6 w-20 relative">
+              <div key={logo.id} className="h-6 w-20 relative flex-shrink-0">
                 <Image 
                   src={logo.imageUrl} 
                   alt={logo.description} 
