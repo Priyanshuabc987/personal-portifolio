@@ -1,0 +1,77 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Abstract futuristic tech background",
+      "imageUrl": "https://picsum.photos/seed/ascend1/1200/800",
+      "imageHint": "futuristic technology"
+    },
+    {
+      "id": "project-saas",
+      "description": "SaaS Dashboard interface",
+      "imageUrl": "https://picsum.photos/seed/saas/800/600",
+      "imageHint": "software dashboard"
+    },
+    {
+      "id": "project-ecommerce",
+      "description": "Modern E-commerce mobile app",
+      "imageUrl": "https://picsum.photos/seed/ecom/800/600",
+      "imageHint": "ecommerce app"
+    },
+    {
+      "id": "project-local",
+      "description": "Local business luxury brand website",
+      "imageUrl": "https://picsum.photos/seed/local/800/600",
+      "imageHint": "luxury website"
+    },
+    {
+      "id": "logo-1",
+      "description": "Partner Logo 1",
+      "imageUrl": "https://picsum.photos/seed/logo1/200/80",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "logo-2",
+      "description": "Partner Logo 2",
+      "imageUrl": "https://picsum.photos/seed/logo2/200/80",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "logo-3",
+      "description": "Partner Logo 3",
+      "imageUrl": "https://picsum.photos/seed/logo3/200/80",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "logo-4",
+      "description": "Partner Logo 4",
+      "imageUrl": "https://picsum.photos/seed/logo4/200/80",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "logo-5",
+      "description": "Partner Logo 5",
+      "imageUrl": "https://picsum.photos/seed/logo5/200/80",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "client-1",
+      "description": "CEO Sarah Jenkins",
+      "imageUrl": "https://picsum.photos/seed/p1/100/100",
+      "imageHint": "professional person"
+    },
+    {
+      "id": "client-2",
+      "description": "Founder Marcus Thorne",
+      "imageUrl": "https://picsum.photos/seed/p2/100/100",
+      "imageHint": "professional person"
+    },
+    {
+      "id": "client-3",
+      "description": "Director Elena Rossi",
+      "imageUrl": "https://picsum.photos/seed/p3/100/100",
+      "imageHint": "professional person"
+    }
+  ]
+}
