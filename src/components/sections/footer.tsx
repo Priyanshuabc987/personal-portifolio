@@ -11,7 +11,7 @@ export function Footer() {
           <div className="sm:col-span-2 space-y-6">
             <div className="flex items-center gap-2 font-headline text-2xl font-bold text-gradient">
               <Rocket className="h-6 w-6 text-primary" />
-              Preplinc Systems
+              PrepLInc Systems
             </div>
             <p className="text-muted-foreground max-w-sm">
               Global engineering hub providing high-performance web systems and AI agents. Built by IIT graduates for visionaries worldwide.
@@ -19,7 +19,7 @@ export function Footer() {
             <div className="space-y-3">
               <div className="flex items-center gap-3 text-sm text-muted-foreground">
                 <Mail className="h-4 w-4 text-primary" />
-                priyanshuabc987@gmail.com
+                official@preplinc.com
               </div>
               <div className="flex items-center gap-3 text-sm text-muted-foreground">
                 <Phone className="h-4 w-4 text-primary" />
@@ -56,7 +56,7 @@ export function Footer() {
           </div>
         </div>
         <div className="pt-8 border-t flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground font-medium">
-          <p>© 2026 Preplinc Systems. Led by Priyanshu Jayswal.</p>
+          <p>© 2026 PrepLInc Systems. Led by Priyanshu Jayswal.</p>
           <div className="flex gap-6">
             <span className="hover:text-primary cursor-pointer transition-colors">Privacy Policy</span>
             <span className="hover:text-primary cursor-pointer transition-colors">Terms of Service</span>

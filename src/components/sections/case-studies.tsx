@@ -9,12 +9,12 @@ import { Button } from "@/components/ui/button";
 const projects = [
   {
     id: 'project-saas',
-    title: "Lead Capture System",
-    category: "Automation",
-    problem: "Real estate agent losing 40% of leads due to 4+ hour response times.",
-    solution: "Built a custom WhatsApp bot integrated with Google Sheets for instant automated lead qualification.",
-    result: "Response time dropped to 2 seconds. Lead conversion increased by 25%.",
-    metric: "Instant Lead Alerts"
+    title: "Nexus Core Singapore",
+    category: "Web & SEO",
+    problem: "B2B IT service firm spending lakhs on ads with zero organic traffic or customers.",
+    solution: "Developed a high-quality modern web architecture focused on B2B conversion and technical SEO.",
+    result: "Started receiving multiple daily organic customers without spending a single rupee on ads.",
+    metric: "100% Organic Growth"
   },
   {
     id: 'project-ecommerce',
@@ -24,6 +24,15 @@ const projects = [
     solution: "Rebuilt as a headless Next.js storefront with optimized image delivery and edge caching.",
     result: "Page speed improved by 70%. Mobile sales grew by 15% in the first month.",
     metric: "70% Faster Loading"
+  },
+  {
+    id: 'project-local',
+    title: "Lead Capture System",
+    category: "Automation",
+    problem: "Real estate agent losing 40% of leads due to 4+ hour response times.",
+    solution: "Built a custom WhatsApp bot integrated with Google Sheets for instant automated lead qualification.",
+    result: "Response time dropped to 2 seconds. Lead conversion increased by 25%.",
+    metric: "Instant Lead Alerts"
   }
 ];
 
@@ -47,7 +56,7 @@ export function CaseStudies() {
 
         <div className="space-y-24">
           {projects.map((project, idx) => {
-            const img = PlaceHolderImages.find(p => p.id === project.id);
+            const img = PlaceHolderImages.find(p => p.id === (idx === 0 ? 'project-saas' : idx === 1 ? 'project-ecommerce' : 'project-local'));
             return (
               <div key={idx} className={`flex flex-col gap-12 ${idx % 2 === 1 ? 'md:flex-row-reverse' : 'md:flex-row'} items-center`}>
                 <div className="flex-1 space-y-8 w-full max-w-full overflow-hidden">
@@ -96,7 +105,6 @@ export function CaseStudies() {
                       </div>
                     </div>
                   </div>
-                  {/* Decorative background element constrained to container using negative indices and overflow hidden on parent section */}
                   <div className="absolute -z-0 -bottom-4 -right-4 md:-bottom-6 md:-right-6 w-1/2 h-1/2 border border-primary/20 rounded-3xl pointer-events-none hidden sm:block" />
                 </div>
               </div>

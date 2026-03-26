@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -13,17 +12,29 @@ import { useToast } from "@/hooks/use-toast";
 export function ContactForm() {
   const { toast } = useToast();
   const [loading, setLoading] = useState(false);
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    service: "Custom Website",
+    message: ""
+  });
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
+    
+    // Construct WhatsApp message
+    const waMessage = `Hi Priyanshu, my name is ${formData.name}. I'm interested in: ${formData.service}. \n\nDetails: ${formData.message} \n\nMy email: ${formData.email}`;
+    const waUrl = `https://wa.me/917307134641?text=${encodeURIComponent(waMessage)}`;
+
     setTimeout(() => {
       setLoading(false);
       toast({
-        title: "Message Sent!",
-        description: "I'll personally get back to you within a few hours.",
+        title: "Redirecting to WhatsApp...",
+        description: "Your details are ready to send.",
       });
-    }, 1500);
+      window.open(waUrl, '_blank');
+    }, 1000);
   };
 
   return (
@@ -73,26 +84,54 @@ export function ContactForm() {
             <div className="grid md:grid-cols-2 gap-6">
               <div className="space-y-2">
                 <Label htmlFor="name">Full Name</Label>
-                <Input id="name" placeholder="Your name" required className="bg-background/50" />
+                <Input 
+                  id="name" 
+                  placeholder="Your name" 
+                  required 
+                  className="bg-background/50" 
+                  value={formData.name}
+                  onChange={(e) => setFormData({...formData, name: e.target.value})}
+                />
               </div>
               <div className="space-y-2">
                 <Label htmlFor="email">Email</Label>
-                <Input id="email" type="email" placeholder="email@example.com" required className="bg-background/50" />
+                <Input 
+                  id="email" 
+                  type="email" 
+                  placeholder="email@example.com" 
+                  required 
+                  className="bg-background/50" 
+                  value={formData.email}
+                  onChange={(e) => setFormData({...formData, email: e.target.value})}
+                />
               </div>
             </div>
             <div className="space-y-2">
               <Label htmlFor="service">Interested In</Label>
-              <select className="w-full h-10 px-3 py-2 rounded-md border border-input bg-background/50 text-sm focus:ring-2 focus:ring-primary outline-none appearance-none">
+              <select 
+                id="service"
+                className="w-full h-10 px-3 py-2 rounded-md border border-input bg-background/50 text-sm focus:ring-2 focus:ring-primary outline-none appearance-none"
+                value={formData.service}
+                onChange={(e) => setFormData({...formData, service: e.target.value})}
+              >
                 <option>Custom Website</option>
                 <option>Mobile App Development</option>
                 <option>WhatsApp Automation</option>
                 <option>AI / LLM Integration</option>
+                <option>Call / Meeting</option>
                 <option>Other Automation</option>
               </select>
             </div>
             <div className="space-y-2">
               <Label htmlFor="message">Project Details & Budget</Label>
-              <Textarea id="message" placeholder="Briefly describe what you're looking to build..." required className="min-h-[120px] bg-background/50" />
+              <Textarea 
+                id="message" 
+                placeholder="Briefly describe what you're looking to build..." 
+                required 
+                className="min-h-[120px] bg-background/50" 
+                value={formData.message}
+                onChange={(e) => setFormData({...formData, message: e.target.value})}
+              />
             </div>
             <Button type="submit" className="w-full h-14 rounded-full text-lg font-bold group bg-primary hover:bg-primary/90" disabled={loading}>
               {loading ? "Sending..." : "Send Message"}

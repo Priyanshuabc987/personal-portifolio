@@ -3,11 +3,11 @@ import './globals.css';
 import { Navbar } from '@/components/sections/navbar';
 
 export const metadata: Metadata = {
-  title: 'Preplinc Systems | Global High-Performance Web, AI & Automation',
+  title: 'PrepLInc Systems | Global High-Performance Web, AI & Automation',
   description: 'Premium web development, mobile apps, and WhatsApp AI automation for startups worldwide. Engineered by IIT graduates led by Priyanshu Jayswal. Solving complex business queries automatically.',
   keywords: [
     'Web Development Bangalore', 'AI Automation Mumbai', 'WhatsApp Bot Developer London', 
-    'Next.js Developer San Francisco', 'Preplinc Systems', 'Priyanshu Jayswal', 
+    'Next.js Developer San Francisco', 'PrepLInc Systems', 'Priyanshu Jayswal', 
     'Automated WhatsApp Menus', 'AI Business Agents', 'Custom SaaS Builder'
   ],
 };

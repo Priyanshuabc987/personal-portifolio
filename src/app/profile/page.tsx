@@ -1,10 +1,9 @@
-
 "use client";
 
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Linkedin, MessageCircle, ExternalLink, GraduationCap, Building2 } from "lucide-react";
+import { Linkedin, MessageCircle, ExternalLink, GraduationCap, Building2, Globe } from "lucide-react";
 
 export default function ProfilePage() {
   return (
@@ -26,11 +25,11 @@ export default function ProfilePage() {
               <div className="space-y-2">
                 <Badge variant="secondary" className="bg-primary/10 text-primary font-bold px-4">FOUNDER @ PREPLINC SYSTEMS</Badge>
                 <h1 className="text-4xl md:text-6xl font-bold">Priyanshu Jayswal</h1>
-                <p className="text-xl text-muted-foreground italic">"IIT Graduate & Technical Architect building global-scale systems."</p>
+                <p className="text-xl text-muted-foreground italic">"Engineering Graduate & Technical Lead building global-scale automation."</p>
               </div>
               
               <p className="text-lg leading-relaxed text-muted-foreground max-w-2xl">
-                I am an IIT engineering graduate (Class of 2026) and technical lead. As the founder of <strong>Preplinc Systems</strong>, I lead a specialized team of top-tier graduates building premium web architectures, cross-platform mobile apps, and sophisticated AI-driven automation for global clients.
+                I am an <strong>engineering graduate</strong> and the founder of <strong>PrepLInc Systems</strong>. I lead a specialized team of top-tier graduates building premium web architectures, cross-platform mobile apps, and sophisticated AI-driven automation for global clients.
               </p>
 
               <div className="flex flex-wrap justify-center md:justify-start gap-4">
@@ -53,20 +52,23 @@ export default function ProfilePage() {
             <div className="p-8 rounded-[2rem] border bg-card/50 backdrop-blur-sm space-y-6">
               <div className="flex items-center gap-3 text-primary">
                 <GraduationCap className="h-6 w-6" />
-                <h3 className="text-2xl font-bold">Academic Background</h3>
+                <h3 className="text-2xl font-bold">Background & Platforms</h3>
               </div>
               <ul className="space-y-4">
                 <li className="flex gap-4">
                   <div className="h-2 w-2 rounded-full bg-primary mt-2 flex-shrink-0" />
-                  <p className="text-muted-foreground">IIT Graduate Student (Class of 2026).</p>
+                  <div>
+                    <p className="font-bold">Founder of Preplinc</p>
+                    <p className="text-muted-foreground text-sm">A premier career guidance platform for engineering students used by top students from IITs and NITs. It consistently ranks in the top search results on Google.</p>
+                  </div>
                 </li>
                 <li className="flex gap-4">
                   <div className="h-2 w-2 rounded-full bg-primary mt-2 flex-shrink-0" />
-                  <p className="text-muted-foreground">Expertise in Distributed Systems, Next.js, and LLM Agents.</p>
+                  <p className="text-muted-foreground">Expertise in Distributed Systems, Next.js, and Autonomous LLM Agents.</p>
                 </li>
                 <li className="flex gap-4">
                   <div className="h-2 w-2 rounded-full bg-primary mt-2 flex-shrink-0" />
-                  <p className="text-muted-foreground">Founder of Preplinc - A top-ranked guidance platform for engineers.</p>
+                  <p className="text-muted-foreground">Specialized in scaling businesses from zero to organic dominance.</p>
                 </li>
               </ul>
             </div>
@@ -78,22 +80,22 @@ export default function ProfilePage() {
               </div>
               <div className="space-y-4">
                 <div className="group">
-                  <h4 className="font-bold flex items-center group-hover:text-primary transition-colors">
+                  <h4 className="font-bold flex items-center group-hover:text-primary transition-colors text-sm">
                     Global Web Architectures <ExternalLink className="ml-2 h-4 w-4 opacity-0 group-hover:opacity-100 transition-all" />
                   </h4>
-                  <p className="text-sm text-muted-foreground">Building high-performance SEO-first platforms for startups in USA, UK, and India.</p>
+                  <p className="text-xs text-muted-foreground">Building high-performance SEO-first platforms for startups in Singapore, USA, and UK.</p>
                 </div>
                 <div className="group">
-                  <h4 className="font-bold flex items-center group-hover:text-primary transition-colors">
+                  <h4 className="font-bold flex items-center group-hover:text-primary transition-colors text-sm">
                     WhatsApp AI Infrastructure <ExternalLink className="ml-2 h-4 w-4 opacity-0 group-hover:opacity-100 transition-all" />
                   </h4>
-                  <p className="text-sm text-muted-foreground">Automating 100% of customer queries with zero manual effort required.</p>
+                  <p className="text-xs text-muted-foreground">Automating 100% of customer queries, product orders, and instant menus.</p>
                 </div>
                 <div className="group">
-                  <h4 className="font-bold flex items-center group-hover:text-primary transition-colors">
-                    Enterprise AI Agents <ExternalLink className="ml-2 h-4 w-4 opacity-0 group-hover:opacity-100 transition-all" />
+                  <h4 className="font-bold flex items-center group-hover:text-primary transition-colors text-sm">
+                    Business Autonomy Agents <ExternalLink className="ml-2 h-4 w-4 opacity-0 group-hover:opacity-100 transition-all" />
                   </h4>
-                  <p className="text-sm text-muted-foreground">Bespoke LLM integrations that replace repetitive manual data tasks.</p>
+                  <p className="text-xs text-muted-foreground">Bespoke LLM integrations that replace manual research and marketing tasks.</p>
                 </div>
               </div>
             </div>

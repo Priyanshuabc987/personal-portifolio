@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Laptop, Smartphone, MessageSquare, Bot, CheckCircle2 } from "lucide-react";
@@ -9,38 +8,38 @@ const services = [
   {
     title: "High-Performance Websites",
     icon: <Laptop className="h-8 w-8 text-primary" />,
-    problem: "Slow, low-converting templates hurting your search rankings.",
-    solution: "Custom Next.js systems engineered for sub-second speeds and global SEO.",
-    outcome: "Increased organic traffic and 2x higher sales conversion.",
+    problem: "Slow templates causing high bounce rates and poor search rankings.",
+    solution: "Custom-coded Next.js architectures built for sub-500ms speeds and global SEO.",
+    outcome: "Rank higher on Google and convert visitors into loyal customers.",
     price: "Starting at ₹10,000",
-    features: ["Next.js & Tailwind", "Global SEO Ready", "Dynamic CMS", "Performance Audit"]
+    features: ["Global SEO Optimization", "Next.js & Tailwind", "Custom CMS", "Performance Audit"]
   },
   {
     title: "WhatsApp Automation",
     icon: <MessageSquare className="h-8 w-8 text-primary" />,
-    problem: "Manual query handling causing slow response and lost leads.",
-    solution: "End-to-end API automation with custom menus and 24/7 AI query solving.",
-    outcome: "100% instant engagement with zero manual effort required.",
+    problem: "Losing customers due to slow replies. Manual query handling is inefficient.",
+    solution: "Instant 24/7 AI-driven automated menus and query solving directly inside WhatsApp.",
+    outcome: "Instantly capture leads, solve queries, and take orders without manual effort.",
     price: "Starting at ₹5,000",
-    features: ["Automated Menus", "Zero-Touch CRM", "Query AI Solving", "Broadcast Engines"]
+    features: ["Instant Query Solving", "Automated Product Menus", "Lead Capture Sync", "24/7 Availability"]
+  },
+  {
+    title: "AI Business Automation",
+    icon: <Bot className="h-8 w-8 text-secondary" />,
+    problem: "Repetitive manual tasks wasting your time and slowing business efficiency.",
+    solution: "Bespoke systems that automate research, sales, marketing, and social media tasks.",
+    outcome: "A self-handling system that makes you free and your business highly efficient.",
+    price: "Custom Quote",
+    features: ["Research Automation", "Automated Sales Outreach", "Social Media Agents", "Autonomy Logic"]
   },
   {
     title: "Mobile App Development",
     icon: <Smartphone className="h-8 w-8 text-secondary" />,
-    problem: "Complex logic needing a native-quality global mobile experience.",
-    solution: "React Native or PWA solutions optimized for international markets.",
-    outcome: "Direct customer retention and seamless mobile performance.",
+    problem: "Need for a complex global mobile presence with native performance.",
+    solution: "High-quality React Native or PWA solutions for iOS and Android.",
+    outcome: "Provide a seamless mobile experience that keeps your users engaged 24/7.",
     price: "Custom Quote",
-    features: ["iOS & Android", "Push Notifications", "Cloud Integration", "Offline Mode"]
-  },
-  {
-    title: "AI Business Agents",
-    icon: <Bot className="h-8 w-8 text-secondary" />,
-    problem: "Repetitive manual tasks wasting your engineering team's time.",
-    solution: "Custom LLM agents that automate data analysis, support, and workflows.",
-    outcome: "Save 20+ hours per week on business operations.",
-    price: "Custom Quote",
-    features: ["Bespoke LLMs", "Workflow Logic", "Auto-Extraction", "Voice Integration"]
+    features: ["iOS & Android", "Cloud Integration", "Offline Sync", "Push Notifications"]
   }
 ];
 
@@ -49,9 +48,9 @@ export function Services() {
     <section id="services" className="py-24 bg-muted/30 overflow-hidden w-full">
       <div className="container px-4 md:px-6 mx-auto">
         <div className="text-center space-y-4 mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold">Global Tech Solutions</h2>
+          <h2 className="text-3xl md:text-5xl font-bold">What We Offer</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            We build modern digital infrastructure for startups and businesses worldwide.
+            Specialized engineering solutions to automate your growth and make your business free.
           </p>
         </div>
 

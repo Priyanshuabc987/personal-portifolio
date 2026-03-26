@@ -10,12 +10,11 @@ export function Hero() {
   const partnerLogos = PlaceHolderImages.filter(img => img.id.startsWith('logo-'));
 
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/917307134641?text=Hi Priyanshu, I saw Preplinc Systems and want to discuss a project.", "_blank");
+    window.open("https://wa.me/917307134641?text=Hi Priyanshu, I saw PrepLInc Systems and want to discuss a project.", "_blank");
   };
 
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-grid-pattern w-full">
-      {/* Overlay to fade grid */}
       <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-background via-transparent to-background pointer-events-none z-10" />
       
       <div className="container relative z-20 px-4 md:px-6 mx-auto">
@@ -30,7 +29,7 @@ export function Hero() {
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">
-            Helping founders in Bangalore, San Francisco, London, and worldwide scale with custom-coded Next.js systems, mobile apps, and WhatsApp AI automation.
+            Helping founders in Dubai, Singapore, San Francisco, and London scale with custom-coded Next.js systems and self-handling AI business automation.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
@@ -52,7 +51,7 @@ export function Hero() {
           </div>
 
           <div className="pt-12 w-full overflow-hidden">
-            <p className="text-sm font-medium text-muted-foreground mb-8">Trusted by startups across global tech hubs</p>
+            <p className="text-sm font-medium text-muted-foreground mb-8">Trusted by visionaries across global tech hubs</p>
             <div className="flex flex-wrap justify-center gap-8 md:gap-16 opacity-40 grayscale hover:grayscale-0 transition-all">
               {partnerLogos.map((logo) => (
                 <div key={logo.id} className="h-6 w-24 relative flex-shrink-0">
@@ -69,8 +68,6 @@ export function Hero() {
           </div>
         </div>
       </div>
-      
-      {/* Background glow constrained within section */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[800px] aspect-square bg-primary/5 rounded-full blur-[120px] pointer-events-none" />
     </section>
   );
