@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -6,22 +7,16 @@ import { PlaceHolderImages } from "@/app/lib/placeholder-images";
 
 const reviews = [
   {
+    name: "Suresh",
+    role: "Executive, Nexus Core Singapore",
+    content: "He completely turned our digital presence around. We went from burning money on ads to getting daily organic B2B leads through our new high-speed site. Highly technical and result-driven.",
+    imageId: "client-suresh"
+  },
+  {
     name: "Rajesh Kumar",
     role: "Founder, TechScale",
-    content: "He built our WhatsApp lead bot in just 3 days. It's saved us hours of manual work and doubled our lead response speed.",
-    imageId: "client-1"
-  },
-  {
-    name: "Sarah Miller",
-    role: "Marketing Head, D2C Hub",
-    content: "The Next.js site he delivered is incredibly fast. Our conversion rates spiked immediately after launch. Highly recommended.",
-    imageId: "client-2"
-  },
-  {
-    name: "Arjun Singh",
-    role: "Real Estate Agent",
-    content: "Clean, professional, and understood our business logic perfectly. The automation systems he built are robust.",
-    imageId: "client-3"
+    content: "The WhatsApp automation system solved our biggest headache: manual query handling. Now, 100% of initial customer queries are solved instantly, even while I'm sleeping. Incredible ROI.",
+    imageId: "client-rajesh"
   }
 ];
 
@@ -32,10 +27,10 @@ export function Testimonials() {
       <div className="container px-4 md:px-6 relative mx-auto">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-3xl md:text-5xl font-bold">What Clients Say</h2>
-          <p className="text-muted-foreground">Practical feedback from real business owners.</p>
+          <p className="text-muted-foreground">Practical feedback from real business owners and founders.</p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {reviews.map((rev, idx) => {
             const img = PlaceHolderImages.find(p => p.id === rev.imageId);
             return (
@@ -45,7 +40,7 @@ export function Testimonials() {
                 </div>
                 <p className="text-lg leading-relaxed italic mb-8">"{rev.content}"</p>
                 <div className="flex items-center gap-4">
-                  <div className="h-12 w-12 rounded-full overflow-hidden relative border">
+                  <div className="h-12 w-12 rounded-full overflow-hidden relative border bg-muted">
                     <Image 
                       src={img?.imageUrl || ''} 
                       alt={rev.name} 

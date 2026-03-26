@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -8,30 +9,21 @@ import { Button } from "@/components/ui/button";
 
 const projects = [
   {
-    id: 'project-saas',
+    id: 'project-nexus',
     title: "Nexus Core Singapore",
     category: "Web & SEO",
-    problem: "B2B IT service firm spending lakhs on ads with zero organic traffic or customers.",
-    solution: "Developed a high-quality modern web architecture focused on B2B conversion and technical SEO.",
-    result: "Started receiving multiple daily organic customers without spending a single rupee on ads.",
+    problem: "A B2B IT service firm spending lakhs on ads with zero organic traffic or customer conversion.",
+    solution: "Developed a high-quality modern web architecture focused on B2B conversion and deep technical SEO.",
+    result: "Achieved consistent daily organic customer inquiries without spending a single rupee on ads.",
     metric: "100% Organic Growth"
-  },
-  {
-    id: 'project-ecommerce',
-    title: "D2C Brand Storefront",
-    category: "Web Development",
-    problem: "Existing Shopify store was slow, hurting mobile conversion rates.",
-    solution: "Rebuilt as a headless Next.js storefront with optimized image delivery and edge caching.",
-    result: "Page speed improved by 70%. Mobile sales grew by 15% in the first month.",
-    metric: "70% Faster Loading"
   },
   {
     id: 'project-local',
     title: "Lead Capture System",
-    category: "Automation",
-    problem: "Real estate agent losing 40% of leads due to 4+ hour response times.",
-    solution: "Built a custom WhatsApp bot integrated with Google Sheets for instant automated lead qualification.",
-    result: "Response time dropped to 2 seconds. Lead conversion increased by 25%.",
+    category: "WhatsApp Automation",
+    problem: "Business losing 40% of potential customers due to slow manual response times (4+ hours).",
+    solution: "Built a custom WhatsApp bot that instantly shares menus and qualifies leads into Google Sheets.",
+    result: "Response time dropped to 2 seconds. Automated lead qualification improved conversion by 25%.",
     metric: "Instant Lead Alerts"
   }
 ];
@@ -44,19 +36,19 @@ export function CaseStudies() {
           <div className="space-y-4">
             <h2 className="text-3xl md:text-5xl font-bold">Practical Results</h2>
             <p className="text-muted-foreground text-lg max-w-xl">
-              Delivering solutions that actually save time or make money. No generic templates.
+              Delivering engineered solutions that save time and drive revenue. No templates, just code.
             </p>
           </div>
           <Button variant="link" className="text-primary font-bold group p-0 h-auto" asChild>
             <a href="#contact">
-              Discuss a project <TrendingUp className="ml-2 h-4 w-4 group-hover:-translate-y-1 transition-transform" />
+              Discuss your project <TrendingUp className="ml-2 h-4 w-4 group-hover:-translate-y-1 transition-transform" />
             </a>
           </Button>
         </div>
 
         <div className="space-y-24">
           {projects.map((project, idx) => {
-            const img = PlaceHolderImages.find(p => p.id === (idx === 0 ? 'project-saas' : idx === 1 ? 'project-ecommerce' : 'project-local'));
+            const img = PlaceHolderImages.find(p => p.id === project.id);
             return (
               <div key={idx} className={`flex flex-col gap-12 ${idx % 2 === 1 ? 'md:flex-row-reverse' : 'md:flex-row'} items-center`}>
                 <div className="flex-1 space-y-8 w-full max-w-full overflow-hidden">
@@ -69,13 +61,13 @@ export function CaseStudies() {
 
                   <div className="space-y-6">
                     <div className="space-y-2">
-                      <h4 className="font-bold text-primary flex items-center">
+                      <h4 className="font-bold text-primary flex items-center text-sm uppercase tracking-wider">
                         <span className="w-8 h-px bg-primary mr-2" /> The Problem
                       </h4>
                       <p className="text-muted-foreground leading-relaxed">{project.problem}</p>
                     </div>
                     <div className="space-y-2">
-                      <h4 className="font-bold text-secondary flex items-center">
+                      <h4 className="font-bold text-secondary flex items-center text-sm uppercase tracking-wider">
                         <span className="w-8 h-px bg-secondary mr-2" /> The Solution
                       </h4>
                       <p className="text-muted-foreground leading-relaxed">{project.solution}</p>
@@ -91,12 +83,12 @@ export function CaseStudies() {
                 </div>
 
                 <div className="flex-1 relative group w-full max-w-[600px]">
-                  <div className="aspect-[4/3] relative rounded-3xl overflow-hidden shadow-2xl border bg-muted z-10">
+                  <div className="aspect-[16/9] relative rounded-3xl overflow-hidden shadow-2xl border bg-muted z-10">
                     <Image 
                       src={img?.imageUrl || ''} 
                       alt={project.title} 
                       fill 
-                      className="object-cover transition-transform duration-700 group-hover:scale-105 opacity-90"
+                      className="object-cover transition-transform duration-700 group-hover:scale-105"
                       data-ai-hint={img?.imageHint}
                     />
                     <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">

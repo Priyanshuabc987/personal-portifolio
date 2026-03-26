@@ -8,22 +8,16 @@
       "imageHint": "futuristic technology"
     },
     {
-      "id": "project-saas",
-      "description": "SaaS Dashboard interface",
-      "imageUrl": "https://picsum.photos/seed/saas/800/600",
-      "imageHint": "software dashboard"
-    },
-    {
-      "id": "project-ecommerce",
-      "description": "Modern E-commerce mobile app",
-      "imageUrl": "https://picsum.photos/seed/ecom/800/600",
-      "imageHint": "ecommerce app"
+      "id": "project-nexus",
+      "description": "Nexus Core Website Screenshot",
+      "imageUrl": "https://picsum.photos/seed/nexuscore/1200/800",
+      "imageHint": "it services landing page"
     },
     {
       "id": "project-local",
-      "description": "Local business luxury brand website",
-      "imageUrl": "https://picsum.photos/seed/local/800/600",
-      "imageHint": "luxury website"
+      "description": "WhatsApp Automation Dashboard",
+      "imageUrl": "https://picsum.photos/seed/wa-auto/800/600",
+      "imageHint": "whatsapp automation"
     },
     {
       "id": "logo-1",
@@ -56,22 +50,22 @@
       "imageHint": "company logo"
     },
     {
-      "id": "client-1",
-      "description": "CEO Sarah Jenkins",
-      "imageUrl": "https://picsum.photos/seed/p1/100/100",
+      "id": "client-suresh",
+      "description": "Suresh, Executive of Nexus Core",
+      "imageUrl": "https://picsum.photos/seed/suresh/100/100",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "client-rajesh",
+      "description": "Rajesh Kumar, Founder TechScale",
+      "imageUrl": "https://picsum.photos/seed/rajesh/100/100",
       "imageHint": "professional person"
     },
     {
-      "id": "client-2",
-      "description": "Founder Marcus Thorne",
-      "imageUrl": "https://picsum.photos/seed/p2/100/100",
-      "imageHint": "professional person"
-    },
-    {
-      "id": "client-3",
-      "description": "Director Elena Rossi",
-      "imageUrl": "https://picsum.photos/seed/p3/100/100",
-      "imageHint": "professional person"
+      "id": "priyanshu-profile",
+      "description": "Priyanshu Jayswal Profile",
+      "imageUrl": "https://media.licdn.com/dms/image/v2/D5603AQEupa6qToQMVQ/profile-displayphoto-shrink_200_200/B56ZUC_nM3HQAY-/0/1739511988333?e=2147483647&v=beta&t=6j231qMy1rYEH1qJw8YBdO4ZukLjbZuN9kAPZ0gXtbw",
+      "imageHint": "professional portrait"
     }
   ]
 }
