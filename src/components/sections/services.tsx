@@ -46,8 +46,8 @@ const services = [
 
 export function Services() {
   return (
-    <section id="services" className="py-24 bg-muted/30 overflow-hidden">
-      <div className="container px-4 md:px-6">
+    <section id="services" className="py-24 bg-muted/30 overflow-hidden w-full">
+      <div className="container px-4 md:px-6 mx-auto">
         <div className="text-center space-y-4 mb-16">
           <h2 className="text-3xl md:text-5xl font-bold">Global Tech Solutions</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">

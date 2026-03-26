@@ -27,8 +27,8 @@ export function ContactForm() {
   };
 
   return (
-    <section id="contact" className="py-24 bg-muted/20 overflow-hidden">
-      <div className="container px-4 md:px-6">
+    <section id="contact" className="py-24 bg-muted/20 overflow-hidden w-full">
+      <div className="container px-4 md:px-6 mx-auto">
         <div className="grid lg:grid-cols-2 gap-16 items-start">
           <div className="space-y-8">
             <div className="space-y-4">
@@ -62,7 +62,7 @@ export function ContactForm() {
                 </div>
               </div>
               
-              <Button size="lg" className="w-full rounded-full h-14 bg-background border text-foreground hover:bg-muted">
+              <Button size="lg" className="w-full rounded-full h-14 bg-background border text-foreground hover:bg-muted" onClick={() => window.open('https://wa.me/917307134641', '_blank')}>
                 <Calendar className="mr-2 h-5 w-5" />
                 Schedule a 15-min Discovery Call
               </Button>

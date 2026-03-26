@@ -90,8 +90,8 @@ export const blogPosts = [
 
 export default function BlogPage() {
   return (
-    <main className="min-h-screen pt-32 pb-24 overflow-x-hidden">
-      <div className="container px-4 md:px-6">
+    <main className="min-h-screen pt-32 pb-24 overflow-x-hidden w-full">
+      <div className="container px-4 md:px-6 mx-auto">
         <div className="max-w-4xl mx-auto space-y-12">
           <div className="space-y-4 text-center">
             <h1 className="text-4xl md:text-6xl font-bold">Preplinc <span className="text-gradient">Systems Insights</span></h1>

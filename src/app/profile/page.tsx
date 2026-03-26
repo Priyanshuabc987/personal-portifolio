@@ -8,8 +8,8 @@ import { Linkedin, MessageCircle, ExternalLink, GraduationCap, Building2 } from 
 
 export default function ProfilePage() {
   return (
-    <main className="min-h-screen pt-32 pb-24 overflow-x-hidden">
-      <div className="container px-4 md:px-6">
+    <main className="min-h-screen pt-32 pb-24 overflow-x-hidden w-full">
+      <div className="container px-4 md:px-6 mx-auto">
         <div className="max-w-5xl mx-auto space-y-16">
           {/* Header */}
           <div className="flex flex-col md:flex-row gap-12 items-center md:items-start">
