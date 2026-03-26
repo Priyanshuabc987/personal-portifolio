@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -28,9 +27,9 @@ const reviews = [
 
 export function Testimonials() {
   return (
-    <section className="py-24 bg-background relative overflow-hidden">
+    <section className="py-24 bg-background relative overflow-hidden w-full">
       <div className="absolute top-0 right-0 w-96 h-96 bg-secondary/5 blur-[120px] rounded-full pointer-events-none" />
-      <div className="container px-4 md:px-6 relative">
+      <div className="container px-4 md:px-6 relative mx-auto">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-3xl md:text-5xl font-bold">What Clients Say</h2>
           <p className="text-muted-foreground">Practical feedback from real business owners.</p>

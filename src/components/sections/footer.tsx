@@ -6,7 +6,7 @@ import Link from "next/link";
 export function Footer() {
   return (
     <footer className="py-16 border-t bg-background overflow-hidden w-full">
-      <div className="container px-4 md:px-6">
+      <div className="container px-4 md:px-6 mx-auto">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           <div className="sm:col-span-2 space-y-6">
             <div className="flex items-center gap-2 font-headline text-2xl font-bold text-gradient">

@@ -29,8 +29,8 @@ const projects = [
 
 export function CaseStudies() {
   return (
-    <section id="work" className="py-24 overflow-hidden bg-background">
-      <div className="container px-4 md:px-6">
+    <section id="work" className="py-24 overflow-hidden bg-background w-full">
+      <div className="container px-4 md:px-6 mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <div className="space-y-4">
             <h2 className="text-3xl md:text-5xl font-bold">Practical Results</h2>
@@ -50,7 +50,7 @@ export function CaseStudies() {
             const img = PlaceHolderImages.find(p => p.id === project.id);
             return (
               <div key={idx} className={`flex flex-col gap-12 ${idx % 2 === 1 ? 'md:flex-row-reverse' : 'md:flex-row'} items-center`}>
-                <div className="flex-1 space-y-8 w-full">
+                <div className="flex-1 space-y-8 w-full max-w-full overflow-hidden">
                   <div className="space-y-2">
                     <Badge variant="secondary" className="bg-secondary/10 text-secondary border-secondary/20 font-bold uppercase tracking-wider">
                       {project.category}
@@ -82,7 +82,7 @@ export function CaseStudies() {
                 </div>
 
                 <div className="flex-1 relative group w-full max-w-[600px]">
-                  <div className="aspect-[4/3] relative rounded-3xl overflow-hidden shadow-2xl border bg-muted">
+                  <div className="aspect-[4/3] relative rounded-3xl overflow-hidden shadow-2xl border bg-muted z-10">
                     <Image 
                       src={img?.imageUrl || ''} 
                       alt={project.title} 
@@ -96,8 +96,8 @@ export function CaseStudies() {
                       </div>
                     </div>
                   </div>
-                  {/* Decorative background element constrained to container */}
-                  <div className="absolute -z-10 -bottom-4 -right-4 md:-bottom-6 md:-right-6 w-1/2 h-1/2 border border-primary/20 rounded-3xl pointer-events-none" />
+                  {/* Decorative background element constrained to container using negative indices and overflow hidden on parent section */}
+                  <div className="absolute -z-0 -bottom-4 -right-4 md:-bottom-6 md:-right-6 w-1/2 h-1/2 border border-primary/20 rounded-3xl pointer-events-none hidden sm:block" />
                 </div>
               </div>
             );
