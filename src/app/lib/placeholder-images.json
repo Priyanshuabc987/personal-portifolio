@@ -9,13 +9,13 @@
     {
       "id": "project-nexus",
       "description": "Nexus Core Website Screenshot",
-      "imageUrl": "https://picsum.photos/seed/nexuscore/1200/800",
+      "imageUrl": "https://res.cloudinary.com/dbyhlk5ze/image/upload/v1774504255/Screenshot_from_2026-03-26_10-08-05_ch0ny8.png",
       "imageHint": "it services landing page"
     },
     {
       "id": "project-local",
       "description": "WhatsApp Automation Dashboard",
-      "imageUrl": "https://picsum.photos/seed/wa-auto/800/600",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDtoBe-HI5YzpYrPghGxa7-GhX4mW01rMKxw&s",
       "imageHint": "whatsapp automation"
     },
     {
