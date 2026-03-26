@@ -1,4 +1,3 @@
-
 {
   "placeholderImages": [
     {
@@ -56,15 +55,21 @@
       "imageHint": "professional man"
     },
     {
-      "id": "client-rajesh",
-      "description": "Rajesh Kumar, Founder TechScale",
-      "imageUrl": "https://picsum.photos/seed/rajesh/100/100",
-      "imageHint": "professional person"
+      "id": "client-deepa",
+      "description": "Deepa, Founder Bilwa Boul",
+      "imageUrl": "https://picsum.photos/seed/woman1/100/100",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "client-arjun",
+      "description": "Arjun Singh, Real Estate Agent",
+      "imageUrl": "https://picsum.photos/seed/man2/100/100",
+      "imageHint": "professional man"
     },
     {
       "id": "priyanshu-profile",
       "description": "Priyanshu Jayswal Profile",
-      "imageUrl": "https://media.licdn.com/dms/image/v2/D5603AQEupa6qToQMVQ/profile-displayphoto-shrink_200_200/B56ZUC_nM3HQAY-/0/1739511988333?e=2147483647&v=beta&t=6j231qMy1rYEH1qJw8YBdO4ZukLjbZuN9kAPZ0gXtbw",
+      "imageUrl": "https://res.cloudinary.com/dbyhlk5ze/image/upload/v1768762525/mine_vn7bbq.jpg",
       "imageHint": "professional portrait"
     }
   ]
